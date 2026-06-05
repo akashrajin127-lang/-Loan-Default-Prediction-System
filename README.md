@@ -57,9 +57,10 @@ Machine Learning Model
 DetailValueModelLinear Regression (scikit-learn)Features (X)annual_inc, int_rate, termTarget (y)loan_amntTrain/Test80% / 20% split (random_state=42)MetricR² Score
 
 Since the data is randomly generated, the R² score is expected to be close to 0, indicating no real relationship between the features and target."
-
-
-
+<img width="695" height="470" alt="image" src="https://github.com/user-attachments/assets/4e16543c-fdc0-427d-bf41-7a08b9468e40" />
+<img width="868" height="547" alt="image" src="https://github.com/user-attachments/assets/b1cd10fc-fe2a-475e-8f9d-674002db39b1" />
+<img width="841" height="470" alt="image" src="https://github.com/user-attachments/assets/5fccddb4-69e5-4446-aa75-b48331c80729" />
+<img width="841" height="470" alt="image" src="https://github.com/user-attachments/assets/f0a0fcd2-06a5-46ce-8060-8a1e1bfe6d27" />
+<img width="695" height="470" alt="image" src="https://github.com/user-attachments/assets/d0032b46-d24e-49d8-98de-5503a1362183" />
 <img width="1182" height="824" alt="image" src="https://github.com/user-attachments/assets/a0cb458b-e067-4ae9-a0b5-acaaf67fe82a" />
-
 <img width="868" height="547" alt="image" src="https://github.com/user-attachments/assets/90c597a5-232f-494f-a7fe-0ffc0b6d39a4" />
