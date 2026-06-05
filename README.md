@@ -56,4 +56,10 @@ ChartLibraryDescriptionLoan Status DistributionseabornCount of Fully Paid vs. De
 Machine Learning Model
 DetailValueModelLinear Regression (scikit-learn)Features (X)annual_inc, int_rate, termTarget (y)loan_amntTrain/Test80% / 20% split (random_state=42)MetricR² Score
 
-Since the data is randomly generated, the R² score is expected to be close to 0, indicating no real relationship between the features and target.
+Since the data is randomly generated, the R² score is expected to be close to 0, indicating no real relationship between the features and target."
+
+
+
+<img width="1182" height="824" alt="image" src="https://github.com/user-attachments/assets/a0cb458b-e067-4ae9-a0b5-acaaf67fe82a" />
+
+<img width="868" height="547" alt="image" src="https://github.com/user-attachments/assets/90c597a5-232f-494f-a7fe-0ffc0b6d39a4" />
